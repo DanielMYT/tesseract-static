@@ -227,7 +227,6 @@ popd
 $(${CC} -print-prog-name=strip) --strip-all src_tesseract/tesseract
 
 # Install licenses. Tesseract first and then everything else.
-
 while read -r lic; do
   licfile=""
   if test "$(echo "${lic}" | cut -d/ -f1)" = "src_tesseract"; then
